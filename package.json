@@ -1,0 +1,39 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest",
+    "generate-assets": "ts-node scripts/generate-assets.ts",
+    "generate-audio": "ts-node scripts/generate-audio.ts",
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/khajaaijaz26/Box-Puzzle.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/khajaaijaz26/Box-Puzzle/issues"
+  },
+  "homepage": "https://github.com/khajaaijaz26/Box-Puzzle#readme",
+  "dependencies": {
+    "phaser": "^3.90.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12",
+    "vitest": "^4.0.6",
+    "wavefile": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^24.9.2",
+    "fs-extra": "^11.3.2",
+    "jsdom": "^27.1.0",
+    "ts-node": "^10.9.2"
+  }
+}
